@@ -1,0 +1,143 @@
+/* Базовые стили и высокий контраст для WAVE */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f8;
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+
+/* 3. Ссылка Skip to Main Content (видна только при фокусе) */
+.skip-link {
+  position: absolute;
+  top: -50px;
+  left: 10px;
+  background-color: #0b3d91;
+  color: #ffffff;
+  padding: 10px 15px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
+/* Шапка и 4. Навигация (использовано более 3 свойств CSS + 7. Flex) */
+header {
+  background-color: #1b4332;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style-type: none;
+  margin: 0 0 15px 0;
+  padding: 10px;
+  background-color: #081c15;
+  border-radius: 8px;
+}
+
+.navbar a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* 8. Псевдокласс hover с переходом */
+.navbar a:hover,
+.navbar a.active {
+  background-color: #d8f3dc;
+  color: #081c15;
+}
+
+main {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+/* 5. Стилизация всех изображений по модели box (border, padding, border-radius) */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border: 3px solid #2d6a4f;
+  padding: 6px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-sizing: border-box;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* 6. Сетка Grid (минимум 2 колонки) */
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #cccccc;
+}
+
+/* 7. Flex для галереи */
+.flex-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.flex-gallery img {
+  width: 280px;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* 9. Селектор nth-child (меняем border-radius у каждого второго изображения) */
+.flex-gallery img:nth-child(even) {
+  border-radius: 30px 4px 30px 4px;
+  border-color: #0b3d91;
+}
+
+/* Страница About */
+.about-box {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #cccccc;
+}
+
+.about-box img {
+  width: 300px;
+}
+
+footer {
+  background-color: #1b4332;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
